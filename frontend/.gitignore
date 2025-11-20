@@ -17,7 +17,7 @@ build/
 out/
 
 # Environment / secret files
-.env
+.envz
 .env.local
 .env.*.local
 *.local

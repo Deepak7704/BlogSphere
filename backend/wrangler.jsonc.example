@@ -1,0 +1,19 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "backend",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-08-15",
+
+  // Environment variables for your Worker
+  "vars": {
+    // Replace these with your actual values in wrangler.jsonc
+    "DIRECT_URL": "your-postgres-direct-url-here",
+    "DATABASE_URL": "your-prisma-accelerate-url-here",
+    "JWT_SECRET": "your-jwt-secret-here"
+  },
+
+  // Enable Node.js compatibility for bcryptjs
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}
